@@ -23,4 +23,4 @@ dist-ssr
 *.sln
 *.sw?
 
-/public/806-hdri-skies-com.hdr
+# /public/806-hdri-skies-com.hdr
